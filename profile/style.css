@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    background-color: rgb(250, 250, 255);
+    color: #222222;
+    font-family: "Lato", sans-serif;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main > div {
+    width: 70%;
+    background-color: white;
+    border-radius: 10px;
+    margin: 5px 0px;
+    padding: 20px;
+    box-shadow: 1px 1px 1px 1px gray;
+}
+
+h1,h2 {
+    margin: 0;
+}
+h2 {
+    font-size: 20px;
+}
+
+li {
+    margin: 5px 0px;
+}
+
+a {
+    color: blueviolet;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(91, 8, 168);
+    /* text-decoration: underline; */
+}
+
+nav {
+    padding: 10px 10px;
+    /* margin: 0px 10px; */
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: rgb(250, 250, 255);
+    opacity: 90%;
+    /* box-shadow: 0.5rem 0.5rem 0.5rem 0.5rem gainsboro; */
+}
+
+nav div {
+    display: inline;
+}
+
+nav .right-aligned {
+    position: absolute;
+    right: 30px;
+}
+
+nav .right-aligned a {
+    margin: 0px 3px;
+}
